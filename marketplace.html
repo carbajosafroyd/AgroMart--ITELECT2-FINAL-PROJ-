@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroMart - Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+  <link rel="stylesheet" href="css/marketplace.css">
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <strong>Agro<span>Mart</span><i class="fa-solid fa-leaf" style="color: rgb(116, 171, 78);"></i></strong>
+  </div>
+  <div class="toggle-button" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="marketplace.html" class="active">Marketplace</a>
+    <a href="add-product.html">Add Product</a>
+    <a href="tips.html">Tips</a>
+    <a href="about.html">About</a>
+  </div>
+  
+</nav>
+
+<body>
+  <div class="marketplace-container">
+    <aside class="sidebar">
+      <h3>Product Search</h3>
+      <div class="search-wrapper">
+        <input type="text" placeholder="Search...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+
+      <h3>Category</h3>
+      <label><input type="checkbox"> <span>Seedling</span></label>
+      <label><input type="checkbox"> <span>Spices</span></label>
+      <label><input type="checkbox"> <span>Herbs</span></label>
+      <label><input type="checkbox"> <span>Vegetable</span></label>
+      <label><input type="checkbox"> <span>Fruit</span></label>
+      <label><input type="checkbox"> <span>Herbs and Spices</span></label>
+      <label><input type="checkbox"> <span>Vegetables</span></label>
+      <label><input type="checkbox"> <span>Processed Goods</span></label>
+    </aside>
+
+    <main class="product-area">
+
+      <!-- New Arrival -->
+      <div class="product-header">
+        <h2>New Arrival</h2>
+        
+        <div class="cart-and-select">
+          
+          <div class="cart-icon" onclick="openLoginModal()">
+            <i class="fas fa-shopping-cart"></i> <span id="cart-count" style="color: rgb(116, 171, 78);">0</span>
+           </div>
+          <select>
+            <option>Latest items</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="container">
+       
+      <div class="card" onclick="openLoginModal()">
+        <span class="badge">In Stock</span>
+        <div class="card-image">
+          <img src="images/Bay Leaves.jpg" alt="">
+        </div>
+        <h3>Dahon sa Paminta</h3>
+        <p>₱20/grams</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Froyd</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 5.3k sold</h6>
+        </div>
+      </div>
+
+      <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/Sibuyas Dahon.jpg" alt="">
+        </div>
+        <h3>Sibuyas Dahon</h3>
+        <p>₱100/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>40.8 | 1k sold</h6>
+        </div>
+      </div>
+
+      <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/Batong.jpg" alt="">
+        </div>
+        <h3>Fresh Batong</h3>
+        <p>₱75/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Felaura</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 12 sold</h6>
+        </div>
+      </div>
+
+      <div class="card" onclick="openLoginModal()">
+        <span class="badge">limited stock</span>
+        <div class="card-image">
+          <img src="images/sweetcorn.jpg" alt="">
+        </div>
+        <h3>Sweetcorn na matamis</h3>
+        <p>₱50/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Nerelie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 60k sold</h6>
+        </div>
+      </div>
+
+      
+
+     </div>
+
+     <hr style="margin: 2rem 3rem;">
+     
+     <!-- List of products -->
+      <div class="product-header">
+        <h2>List of Products</h2>
+      </div>
+
+     <div class="container">
+
+      <div class="card" onclick="openLoginModal()">
+        <span class="badge">Only 5 left</span>
+        <div class="card-image">
+          <img src="images/eggplant.jpg" alt="">
+        </div>
+        <h3>Talong ni Froyd</h3>
+        <p>₱20/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Froyd</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 1.3k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/sili pula.jpg" alt="">
+        </div>
+        <h3>Sili Labuyo</h3>
+        <p>₱30/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 2.3k sold</h6>
+        </div>
+      </div>
+
+      <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/pechay.jpg" alt="">
+        </div>
+        <h3>Pechay Pampahaba ng buhay</h3>
+        <p>₱60/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>5.8 | 1k sold</h6>
+        </div>
+      </div>
+
+      <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/Papaya.jpg" alt="">
+        </div>
+        <h3>Papaya Gulay</h3>
+        <p>₱10/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Felaura</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 62 sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/labanos.png" alt="">
+        </div>
+        <h3>Labanos</h3>
+        <p>₱150/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 12.3k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/watermelon.png" alt="">
+        </div>
+        <h3>Watermelon Yellow</h3>
+        <p>₱70/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Felaura</h5>
+        <h6><i class="fa-solid fa-star"></i>4.2 | 7.3k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/watermelon pula.png" alt="">
+        </div>
+        <h3>Watermelon Red</h3>
+        <p>₱65/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 207 sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/kamote.jpg" alt="">
+        </div>
+        <h3>Kamote</h3>
+        <p>₱40/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Kimbie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 3k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/patola.jpg" alt="">
+        </div>
+        <h3>Patola</h3>
+        <p>₱15/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Nerelie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 1k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/okra.jpg" alt="">
+        </div>
+        <h3>Okra bundle</h3>
+        <p>₱100/bundle</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 2.3k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/cassava.jpeg" alt="">
+        </div>
+        <h3>Cassava</h3>
+        <p>₱20/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Felaura</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 1.4k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/gabi.jpeg" alt="">
+        </div>
+        <h3>Fresh Gabi</h3>
+        <p>₱10/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Froyd</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 2k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/kalabasa.jpg" alt="">
+        </div>
+        <h3>Kalabasa</h3>
+        <p>₱50/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 145 sold</h6>
+        </div>
+      </div>
+
+       
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/bawang.jpg" alt="">
+        </div>
+        <h3>Bawang</h3>
+        <p>₱60/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Kimbie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 1k sold</h6>
+        </div>
+      </div>
+
+       <div class="card" onclick="openLoginModal()">
+        <div class="card-image">
+          <img src="images/repolyo.jpg" alt="">
+        </div>
+        <h3>Repolyo</h3>
+        <p>₱65/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Nerelie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 278 sold</h6>
+        </div>
+      </div>
+
+       
+      </div>
+
+      <div class="pagination">
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>Next</button>
+      </div>
+    </main>
+  </div>
+
+<!-- Footer section -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h3>Agro<span>Mart</span><i class="fa-solid fa-leaf" style="color: rgb(116, 171, 78);"></i></h3>
+      <p>Empowering local farmers through digital solutions and sustainable agriculture.</p>
+    </div>
+    <div class="footer-column">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="add-product.html">Sell Products</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="add-product.html">Add Product</a></li>
+        <li><a href="tips.html">Tips</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Community</h4>
+      <ul>
+        <li><a href="#">Partners</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>About</h4>
+      <ul>
+        <li><a href="about.html">Contact</a></li>
+        <li><a href="about.html">Team</a></li>
+        <li><a href="about.html">Mission</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Code of Conduct</a>
+    </div>
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; <span id="year"></span> AgroMart. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- Buyer Login Modal -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+      <div class="wrapper">
+        <div class="ex" onclick="closeModal()">
+        <i class="fa-solid fa-xmark"></i>
+        </div>
+    <div class="title"><span>Login as Buyer</span></div>
+    
+
+    <form>
+      <div class="row">
+        <i class="fas fa-user"></i>
+        <input type="text" placeholder="Email or Phone" required />
+      </div>
+      <div class="row">
+        <i class="fas fa-lock"></i>
+        <input type="password" placeholder="Password" required />
+      </div>
+      <div class="pass"><a href="#">Forgot password?</a></div>
+      <div class="row-button">
+        <button>Login</button>
+      </div>
+      <div class="signup-link">Not a member? <a href="#">Signup now</a></div>
+    </form>
+</div>
+
+<script>
+  function openLoginModal() {
+    document.getElementById("loginModal").style.display = "flex";
+  }
+
+  function closeModal() {
+    document.getElementById("loginModal").style.display = "none";
+  }
+</script>
+</body>
+</html>

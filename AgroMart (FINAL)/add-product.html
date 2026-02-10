@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroMart - Add Product</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+  <link rel="stylesheet" href="css/add-product.css">
+
+  <style>
+    
+  </style>
+
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <strong>Agro<span>Mart</span><i class="fa-solid fa-leaf" style="color: rgb(116, 171, 78);"></i></strong>
+  </div>
+  <div class="toggle-button" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="marketplace.html">Marketplace</a>
+    <a href="add-product.html" class="active">Add Product</a>
+    <a href="tips.html">Tips</a>
+    <a href="about.html">About</a>
+    
+  </div>
+  
+</nav>
+
+<body>
+  <div class="marketplace-container">
+    <aside class="sidebar">
+      <h3>Product Search</h3>
+      <div class="search-wrapper">
+        <input type="text" placeholder="Search...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+
+      <h3>Category</h3>
+      <label><input type="checkbox"> <span>Seedling</span></label>
+      <label><input type="checkbox"> <span>Spices</span></label>
+      <label><input type="checkbox"> <span>Herbs</span></label>
+      <label><input type="checkbox"> <span>Vegetable</span></label>
+      <label><input type="checkbox"> <span>Fruit</span></label>
+      <label><input type="checkbox"> <span>Herbs and Spices</span></label>
+      <label><input type="checkbox"> <span>Vegetables</span></label>
+      <label><input type="checkbox"> <span>Processed Goods</span></label>
+    </aside>
+
+    <main class="product-area">
+
+      <!-- Add Product -->
+      <div class="product-header">
+        <h2>Add Product</h2>
+      </div>
+      
+      <div class="container-add-product">
+        <div class="card-add-product" onclick="openLoginModal()">
+          <div class="add-product-plus">
+            <i class="fa-regular fa-plus"></i>
+          </div>
+        </div>
+      </div>
+
+     <hr style="margin: 2rem 3rem;">
+     
+     <!-- List of products -->
+      <div class="product-header">
+        <h2>Your Products</h2>
+      </div>
+
+     <div class="container">
+       
+      <div class="card">
+        <span class="badge">Only 5 left</span>
+        <div class="card-image">
+          <img src="images/eggplant.jpg" alt="">
+        </div>
+        <h3>Talong ni Froyd</h3>
+        <p>₱20/Kilo</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> You</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 3.3k sold</h6>
+        </div>
+
+         <div class="btn">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </div>
+
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/pechay.jpg" alt="">
+        </div>
+        <h3>Pechay Pampahaba ng buhay</h3>
+        <p>₱60/Kilo</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> You</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 1k sold</h6>
+        </div>
+
+        <div class="btn">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/kamote.jpg" alt="">
+        </div>
+        <h3>Kamote</h3>
+        <p>₱20/Kilo</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> You</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 102 sold</h6>
+        </div>
+
+        <div class="btn">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/palay.jpg" alt="">
+        </div>
+        <h3>Palay 160 - Variety</h3>
+        <p>₱19/Kilo</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Felaura</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 102 sold</h6>
+        </div>
+
+        <div class="btn">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </div> 
+      </div>
+     </div>
+
+      <div class="pagination">
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>Next</button>
+      </div>
+    </main>
+  </div>
+
+<!-- Footer section -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h3>Agro<span>Mart</span><i class="fa-solid fa-leaf" style="color: rgb(116, 171, 78);"></i></h3>
+      <p>Empowering local farmers through digital solutions and sustainable agriculture.</p>
+    </div>
+    <div class="footer-column">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="add-product.html">Sell Products</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="add-product.html">Add Product</a></li>
+        <li><a href="tips.html">Tips</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Community</h4>
+      <ul>
+        <li><a href="#">Partners</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>About</h4>
+      <ul>
+        <li><a href="about.html">Contact</a></li>
+        <li><a href="about.html">Team</a></li>
+        <li><a href="about.html">Mission</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Code of Conduct</a>
+    </div>
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; <span id="year"></span> AgroMart. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- Seller Login Modal -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+      <div class="wrapper">
+        <div class="ex" onclick="closeModal()">
+        <i class="fa-solid fa-xmark"></i>
+        </div>
+    <div class="title"><span>Login as Seller</span></div>
+    
+
+    <form>
+      <div class="row">
+        <i class="fas fa-user"></i>
+        <input type="text" placeholder="Email or Phone" required />
+      </div>
+      <div class="row">
+        <i class="fas fa-lock"></i>
+        <input type="password" placeholder="Password" required />
+      </div>
+      <div class="pass"><a href="#">Forgot password?</a></div>
+      <div class="row-button">
+        <button>Login</button>
+      </div>
+      <div class="signup-link">Not a member? <a href="#">Signup now</a></div>
+    </form>
+</div>
+
+<script>
+  function openLoginModal() {
+    document.getElementById("loginModal").style.display = "flex";
+  }
+
+  function closeModal() {
+    document.getElementById("loginModal").style.display = "none";
+  }
+</script>
+
+</body>
+</html>

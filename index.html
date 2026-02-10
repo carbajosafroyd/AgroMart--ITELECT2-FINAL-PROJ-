@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroMart - Home</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+  <link rel="stylesheet" href="css/home.css">
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+
+
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <strong>Agro<span>Mart</span><i class="fa-solid fa-leaf" style="color: rgb(116, 171, 78);"></i></strong>
+  </div>
+  <div class="toggle-button" onclick="toggleMenu()">
+    <i class="fas fa-bars"></i>
+  </div>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="marketplace.html">Marketplace</a>
+    <a href="add-product.html">Add Product</a>
+    <a href="tips.html">Tips</a>
+    <a href="about.html">About</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="section-hero">
+  
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="videos/globalFarms-video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="hero-content">
+    <h1>What is Agro<span>Mart</span>?</h1>
+    <p>
+      AgroMart is a digital marketplace platform that connects local farmers to potential buyers and empowers them with tools and tips for sustainable farming.
+    </p>
+    <a href="about.html"><button>Learn more</button></a>
+    
+  </div>  
+</section>
+
+<!-- Overlay BOX -->
+<div class="overlay-section">
+
+  <div class="card-icons">
+    <div class="icons">
+      <i class="fa-solid fa-seedling"></i>
+    </div>
+    <div>
+    <p>Seadling</p>
+    </div>
+  </div>
+
+  <div class="card-icons">
+    <div class="icons">
+      <i class="fa-solid fa-pepper-hot"></i>
+    </div>
+    <div>
+    <p>Spices</p>
+    </div>
+  </div>
+
+  <div class="card-icons">
+    <div class="icons">
+      <i class="fa-solid fa-leaf"></i>
+    </div>
+    <div>
+    <p>Herbs</p>
+    </div>
+  </div>
+  
+  <div class="card-icons">
+    <div class="icons">
+      <i class="fa-solid fa-carrot"></i>
+    </div>
+    <div>
+    <p>Vegetable</p>
+    </div>
+  </div>
+
+  <div class="card-icons">
+    <div class="icons">
+      <i class="fa-solid fa-lemon"></i>
+    </div>
+    <div>
+    <p>Fruit</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- Top Product Section -->
+<section class="topproducts-section">
+  <h2 class="heading-topproducts">Top Products</h2>
+  <div class="topproducts-content">
+     
+
+     <div class="container">
+      
+      <div class="card">
+        <span class="badge">In Stock</span>
+        <div class="card-image">
+          <img src="images/palay.jpg" alt="">
+        </div>
+        <h3>Palay 160 - Variety</h3>
+        <p>₱19.00/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Felaura</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 102 sold</h6>
+        </div>
+      </div>
+       
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/paminta.jpg" alt="">
+        </div>
+        <h3>Paminta</h3>
+        <p>₱100.00/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Kimbie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 4k sold</h6>
+        </div>
+      </div>
+
+      
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/kalabo.jpg" alt="">
+        </div>
+        <h3>Kalabo Laban sa Ubo</h3>
+        <p>₱30.00/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Lie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 1k sold</h6>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="badge">Only 5 left</span>
+        <div class="card-image">
+          <img src="images/eggplant.jpg" alt="">
+        </div>
+        <h3>Talong ni Froyd</h3>
+        <p>₱20.00/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Froyd</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 3.3k sold</h6>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <img src="images/rambutan.jpg" alt="">
+        </div>
+        <h3>Rambutan na matamis</h3>
+        <p>₱50.00/Kg</p>
+        <div class="user-and-cart">
+        <h5><i class="fa-solid fa-user"></i> Nerelie</h5>
+        <h6><i class="fa-solid fa-star"></i>4.8 | 60k sold</h6>
+        </div>
+      </div>      
+    </div>
+  </div>
+
+</section>
+
+<!-- Your Harvest, Your Market Section -->
+<section class="section-solution">
+   <h1>Your Harvest, Your Market</h1>
+
+
+  <div class="solution-content1">
+    <div class="img1">
+      <img src="images/farmboyxbuyer.png" alt="">
+    </div>
+    <div class="text-box1">
+      <p>We drive agricultural transactions through our digital platform in combination with our service partnership network. AgroMart accommodates online payments between buyer and seller, product quality check options, and end-to-end logistic services.
+      <br><br>
+      <span>AgroMart does not buy or sell crops and is not a broker. Instead, we offer you the ability to effortlessly market your crop via our platform.</span></p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Section Register -->
+<section class="section-register">
+  <div class="register-box">
+    <div class="text-register">
+      <h2>Are You a Farmer?</h2>
+      <p>By increasing the number of sellers in our community and creating more options for all parties, each new member enhances our marketplace.  Joining our organization signifies more than just signing up; it is the start of a path to mutual prosperity.  By signing up, you allow us to provide you with better service.  Today's collaboration is tomorrow's power as a group.</p>
+
+      <button onclick="openLoginModal()">Sign Up</button>
+    </div>
+
+    <div class="img-register">
+      <img src="images/farmer.png" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- Footer section -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h3>Agro<span>Mart</span><i class="fa-solid fa-leaf" style="color: rgb(116, 171, 78);"></i></h3>
+      <p>Empowering local farmers through digital solutions and sustainable agriculture.</p>
+    </div>
+    <div class="footer-column">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="add-product.html">Sell Products</a></li>
+        <li><a href="marketplace.html">Marketplace</a></li>
+        <li><a href="add-product.html">Add Product</a></li>
+        <li><a href="tips.html">Tips</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Community</h4>
+      <ul>
+        <li><a href="#">Partners</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>About</h4>
+      <ul>
+        <li><a href="about.html">Contact</a></li>
+        <li><a href="about.html">Team</a></li>
+        <li><a href="about.html">Mission</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Code of Conduct</a>
+    </div>
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; <span id="year"></span> AgroMart. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<!-- Seller Login Modal -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+      <div class="wrapper">
+        <div class="ex" onclick="closeModal()">
+        <i class="fa-solid fa-xmark"></i>
+        </div>
+    <div class="title"><span>Login as Seller</span></div>
+    
+
+    <form>
+      <div class="row">
+        <i class="fas fa-user"></i>
+        <input type="text" placeholder="Email or Phone" required />
+      </div>
+      <div class="row">
+        <i class="fas fa-lock"></i>
+        <input type="password" placeholder="Password" required />
+      </div>
+      <div class="pass"><a href="#">Forgot password?</a></div>
+      <div class="row-button">
+        <button>Login</button>
+      </div>
+      <div class="signup-link">Not a member? <a href="#">Signup now</a></div>
+    </form>
+</div>
+
+
+
+<script>
+  function openLoginModal() {
+    document.getElementById("loginModal").style.display = "flex";
+  }
+
+  function closeModal() {
+    document.getElementById("loginModal").style.display = "none";
+  }
+</script>
+</body>
+</html>
